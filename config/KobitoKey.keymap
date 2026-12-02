@@ -48,6 +48,43 @@
             key-positions = <11 12>;
             bindings = <&kp TAB>;
         };
+
+        /* 親指コンボ: 33+36=記号MAP / 33+37=SYSTEM (ベースにいるときだけ。Macは15で判定) */
+
+        combo_map_jis {
+            timeout-ms = <50>;
+            key-positions = <33 36>;
+            bindings = <&mo 11>;
+            layers = <0>;
+        };
+
+        combo_map_us {
+            timeout-ms = <50>;
+            key-positions = <33 36>;
+            bindings = <&mo 10>;
+            layers = <1 2>;
+        };
+
+        combo_map_mac {
+            timeout-ms = <50>;
+            key-positions = <33 36>;
+            bindings = <&mo 17>;
+            layers = <15>;
+        };
+
+        combo_sys {
+            timeout-ms = <50>;
+            key-positions = <33 37>;
+            bindings = <&mo 9>;
+            layers = <0 1 2>;
+        };
+
+        combo_sys_mac {
+            timeout-ms = <50>;
+            key-positions = <33 37>;
+            bindings = <&mo 18>;
+            layers = <15>;
+        };
     };
 
     macros {
