@@ -120,8 +120,8 @@
             #binding-cells = <0>;
             wait-ms = <10>;
             tap-ms = <10>;
-            bindings = <&bt BT_SEL 1 &to 1>;
-            label = "BT1_US";
+            bindings = <&bt BT_SEL 1 &to 1 &tog 15>;
+            label = "BT1_MAC";
         };
 
         bt2_us: bt2_us {
@@ -138,7 +138,7 @@
             #binding-cells = <0>;
             wait-ms = <10>;
             tap-ms = <10>;
-            bindings = <&bt BT_SEL 3 &to 1 &tog 15>;
+            bindings = <&bt BT_SEL 3 &to 1>;
             label = "BT3_US";
         };
 
@@ -451,7 +451,7 @@
             >;
         };
 
-        /* [15] MAC_BASE (Mac用の差分レイヤー: US配列(レイヤー1)の上に重ねる / BT3で &tog 15)
+        /* [15] MAC_BASE (Mac用の差分レイヤー: US配列(レイヤー1)の上に重ねる / BT1で &tog 15)
          * 位置30,33,34,36以外は透過。MOUSE(7)・SYSTEM(9)より番号が大きいので、透過にしてそれらを隠さないようにする */
 
         mac_base {
